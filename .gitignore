@@ -1,0 +1,45 @@
+# dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# build folders
+dist/
+build/
+.next/
+out/
+
+# logs
+logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# coverage
+coverage/
+
+# temporary files
+tmp/
+temp/
+
+# dotenv example allowed
+!.env.example
+
+# package lock optional (agar kerak bo'lmasa)
+# package-lock.json
+# yarn.lock
